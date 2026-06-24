@@ -1,0 +1,27 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "OrderEvent",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "long"
+    },
+    {
+      "name": "eventType",
+      "type": "string"
+    },
+    {
+      "name": "customerId",
+      "type": "long"
+    },
+    {
+      "name": "totalAmount",
+      "type": "double"
+    },
+    {
+      "name": "eventTime",
+      "type": "string"
+    }
+  ]
+}

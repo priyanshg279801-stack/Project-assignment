@@ -1,0 +1,19 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "ProductEvent",
+  "fields": [
+    {
+      "name": "productId",
+      "type": "long"
+    },
+    {
+      "name": "productName",
+      "type": "string"
+    },
+    {
+      "name": "quantity",
+      "type": "int"
+    }
+  ]
+}

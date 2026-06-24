@@ -1,0 +1,23 @@
+{
+  "namespace": "com.ecommerce.avro",
+  "type": "record",
+  "name": "PaymentEvent",
+  "fields": [
+    {
+      "name": "paymentId",
+      "type": "long"
+    },
+    {
+      "name": "orderId",
+      "type": "long"
+    },
+    {
+      "name": "status",
+      "type": "string"
+    },
+    {
+      "name": "amount",
+      "type": "double"
+    }
+  ]
+}
